@@ -8,7 +8,7 @@
 
 <meta name="author" content="Grupo 3">
 
-<title>“Anotación de Imágenes de Hojas de Níspero con Label Studio</title>
+<title>“Uso de Label Studio como Sistema de Etiquetado de Imágenes de hojas de Níspero (Eriobotrya japonica)para Modelos de Aprendizaje Automático</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -20,41 +20,6 @@ ul.task-list li input[type="checkbox"] {
   width: 0.8em;
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
-}
-/* CSS for syntax highlighting */
-html { -webkit-text-size-adjust: 100%; }
-pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
-pre > code.sourceCode > span:empty { height: 1.2em; }
-.sourceCode { overflow: visible; }
-code.sourceCode > span { color: inherit; text-decoration: inherit; }
-div.sourceCode { margin: 1em 0; }
-pre.sourceCode { margin: 0; }
-@media screen {
-div.sourceCode { overflow: auto; }
-}
-@media print {
-pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
-}
-pre.numberSource code
-  { counter-reset: source-line 0; }
-pre.numberSource code > span
-  { position: relative; left: -4em; counter-increment: source-line; }
-pre.numberSource code > span > a:first-child::before
-  { content: counter(source-line);
-    position: relative; left: -1em; text-align: right; vertical-align: baseline;
-    border: none; display: inline-block;
-    -webkit-touch-callout: none; -webkit-user-select: none;
-    -khtml-user-select: none; -moz-user-select: none;
-    -ms-user-select: none; user-select: none;
-    padding: 0 4px; width: 4em;
-  }
-pre.numberSource { margin-left: 3em;  padding-left: 4px; }
-div.sourceCode
-  {   }
-@media screen {
-pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
 </style>
 
@@ -70,53 +35,50 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="index_files/libs/bootstrap/bootstrap.min.js"></script>
 <link href="index_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="index_files/libs/bootstrap/bootstrap-813c323200a87c37e262811031999de4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
-<style>html{ scroll-behavior: smooth; }</style>
 
 
 </head>
 
 <body class="quarto-light">
 
-<div id="quarto-content" class="page-columns page-rows-contents page-layout-full toc-left">
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article toc-left">
 <div id="quarto-sidebar-toc-left" class="sidebar toc-left">
   <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#integrantes-g1" id="toc-integrantes-g1" class="nav-link active" data-scroll-target="#integrantes-g1"><span class="header-section-number">1</span> INTEGRANTES G1</a></li>
+  <li><a href="#integrantes-g3" id="toc-integrantes-g3" class="nav-link active" data-scroll-target="#integrantes-g3"><span class="header-section-number">1</span> INTEGRANTES G3</a></li>
   <li><a href="#introducción" id="toc-introducción" class="nav-link" data-scroll-target="#introducción"><span class="header-section-number">2</span> INTRODUCCIÓN</a></li>
   <li><a href="#objetivos" id="toc-objetivos" class="nav-link" data-scroll-target="#objetivos"><span class="header-section-number">3</span> OBJETIVOS</a>
   <ul class="collapse">
   <li><a href="#general" id="toc-general" class="nav-link" data-scroll-target="#general"><span class="header-section-number">3.1</span> General</a></li>
   <li><a href="#específicos" id="toc-específicos" class="nav-link" data-scroll-target="#específicos"><span class="header-section-number">3.2</span> Específicos</a></li>
   </ul></li>
-  <li><a href="#desarrollo" id="toc-desarrollo" class="nav-link" data-scroll-target="#desarrollo"><span class="header-section-number">4</span> DESARROLLO</a>
+  <li><a href="#metodología" id="toc-metodología" class="nav-link" data-scroll-target="#metodología"><span class="header-section-number">4</span> METODOLOGÍA</a>
   <ul class="collapse">
-  <li><a href="#recolección-y-organización-de-datos" id="toc-recolección-y-organización-de-datos" class="nav-link" data-scroll-target="#recolección-y-organización-de-datos"><span class="header-section-number">4.1</span> Recolección y organización de datos</a></li>
-  <li><a href="#librerías" id="toc-librerías" class="nav-link" data-scroll-target="#librerías"><span class="header-section-number">4.2</span> Librerías</a></li>
-  <li><a href="#cargar-base-de-datos" id="toc-cargar-base-de-datos" class="nav-link" data-scroll-target="#cargar-base-de-datos"><span class="header-section-number">4.3</span> Cargar base de datos</a>
-  <ul class="collapse">
-  <li><a href="#comparación-de-medias" id="toc-comparación-de-medias" class="nav-link" data-scroll-target="#comparación-de-medias"><span class="header-section-number">4.3.1</span> Comparación de medias</a></li>
-  <li><a href="#comparación-de-medias-1" id="toc-comparación-de-medias-1" class="nav-link" data-scroll-target="#comparación-de-medias-1"><span class="header-section-number">4.3.2</span> Comparación de medias</a></li>
-  </ul></li>
+  <li><a href="#base-datos-area-ancho-y-alto" id="toc-base-datos-area-ancho-y-alto" class="nav-link" data-scroll-target="#base-datos-area-ancho-y-alto"><span class="header-section-number">4.1</span> Base datos area, ancho y alto</a></li>
+  <li><a href="#etiquetas" id="toc-etiquetas" class="nav-link" data-scroll-target="#etiquetas"><span class="header-section-number">4.2</span> Etiquetas</a></li>
+  <li><a href="#recolección-y-preparación-de-las-imágenes" id="toc-recolección-y-preparación-de-las-imágenes" class="nav-link" data-scroll-target="#recolección-y-preparación-de-las-imágenes"><span class="header-section-number">4.3</span> Recolección y preparación de las imágenes</a></li>
+  <li><a href="#configuración-de-label-studio" id="toc-configuración-de-label-studio" class="nav-link" data-scroll-target="#configuración-de-label-studio"><span class="header-section-number">4.4</span> Configuración de Label Studio</a></li>
+  <li><a href="#proceso-de-anotación-de-imágenes" id="toc-proceso-de-anotación-de-imágenes" class="nav-link" data-scroll-target="#proceso-de-anotación-de-imágenes"><span class="header-section-number">4.5</span> Proceso de anotación de imágenes</a></li>
+  <li><a href="#exportación-y-organización-de-los-datos-anotados" id="toc-exportación-y-organización-de-los-datos-anotados" class="nav-link" data-scroll-target="#exportación-y-organización-de-los-datos-anotados"><span class="header-section-number">4.6</span> Exportación y organización de los datos anotados</a></li>
   </ul></li>
   <li><a href="#conclusiones" id="toc-conclusiones" class="nav-link" data-scroll-target="#conclusiones"><span class="header-section-number">5</span> CONCLUSIONES</a></li>
-  <li><a href="#referencias" id="toc-referencias" class="nav-link" data-scroll-target="#referencias"><span class="header-section-number">6</span> REFERENCIAS</a></li>
   </ul>
 </nav>
 </div>
 <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
 </div>
-<main class="content column-page-right" id="quarto-document-content">
+<main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<div class="quarto-title-block"><div><h1 class="title">“Anotación de Imágenes de Hojas de Níspero con Label Studio</h1><button type="button" class="btn code-tools-button" id="quarto-code-tools-source"><i class="bi"></i> Code</button></div></div>
+<h1 class="title">“Uso de Label Studio como Sistema de Etiquetado de Imágenes de hojas de Níspero (<em>Eriobotrya japonica</em>)para Modelos de Aprendizaje Automático</h1>
 </div>
 
 
 
-<div class="quarto-title-meta column-page-right">
+<div class="quarto-title-meta">
 
     <div>
     <div class="quarto-title-meta-heading">Author</div>
@@ -161,8 +123,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <blockquote class="blockquote">
 <p><em>“Anotación de Imágenes de Hojas de Níspero con Label Studio.</em></p>
 </blockquote>
-<section id="integrantes-g1" class="level1" data-number="1">
-<h1 data-number="1"><span class="header-section-number">1</span> INTEGRANTES G1</h1>
+<section id="integrantes-g3" class="level1" data-number="1">
+<h1 data-number="1"><span class="header-section-number">1</span> INTEGRANTES G3</h1>
 <ol type="1">
 <li>Colunche Vasquez Josue</li>
 <li></li>
@@ -176,43 +138,82 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h1 data-number="2"><span class="header-section-number">2</span> INTRODUCCIÓN</h1>
 <p>El análisis de imágenes se ha convertido en una herramienta fundamental dentro del procesamiento de datos y la inteligencia artificial, especialmente en proyectos que requieren identificar, clasificar o medir características presentes en fotografías. En este contexto, la anotación de imágenes es un paso clave, ya que permite definir de manera precisa qué elementos deben ser reconocidos por futuros modelos de aprendizaje automático.</p>
 <p>Label Studio es una plataforma web de código abierto diseñada para facilitar la anotación de diferentes tipos de datos, entre ellos imágenes. Su uso permite crear etiquetas, marcar regiones específicas, clasificar estados o identificar patrones visuales con gran exactitud. Esta herramienta es ampliamente utilizada en proyectos de visión por computadora debido a su flexibilidad, facilidad de uso y capacidad de exportar anotaciones en formatos compatibles con modelos de inteligencia artificial.</p>
-<p>En el presente trabajo se realiza la anotación de imágenes de hojas de níspero, con el objetivo de generar un conjunto de datos estructurado que permita identificar características visuales como formas, bordes, manchas o posibles alteraciones presentes en las hojas. Mediante el uso de Label Studio, se establece un proceso sistemático de etiquetado que proporciona datos organizados y listos para ser utilizados en análisis posteriores o en el entrenamiento de modelos de clasificación y segmentación.</p>
+<p>En el presente trabajo se utiliza Label Studio para la anotación de imágenes de hojas de níspero (Eriobotrya japonica), un cultivo frutal de importancia en diversas regiones. Las imágenes recopiladas representan distintas variaciones morfológicas de las hojas, lo que permite crear un conjunto de datos estructurado que puede emplearse posteriormente en tareas de clasificación, identificación de daños, detección de anomalías o análisis agronómico. La integración de herramientas de anotación como Label Studio contribuye a mejorar la calidad del procesamiento de datos y abre la posibilidad de desarrollar modelos predictivos aplicados a la agricultura de precisión..</p>
 <p>Este trabajo permite comprender la importancia del etiquetado preciso en la preparación de datos, a la vez que muestra el valor de herramientas digitales como Label Studio en proyectos de programación, análisis visual y ciencia de datos.</p>
 </section>
 <section id="objetivos" class="level1" data-number="3">
 <h1 data-number="3"><span class="header-section-number">3</span> OBJETIVOS</h1>
 <section id="general" class="level2" data-number="3.1">
 <h2 data-number="3.1" class="anchored" data-anchor-id="general"><span class="header-section-number">3.1</span> General</h2>
+<p>Explicar el proceso de anotación de imágenes utilizando Label Studio, aplicándolo a un conjunto de imágenes de hojas de níspero (Eriobotrya japonica) para su posterior uso en análisis y proyectos de visión computacional.</p>
 </section>
 <section id="específicos" class="level2" data-number="3.2">
 <h2 data-number="3.2" class="anchored" data-anchor-id="específicos"><span class="header-section-number">3.2</span> Específicos</h2>
+<ol type="1">
+<li><p>Describir el funcionamiento general de Label Studio como plataforma de anotación de imágenes.</p></li>
+<li><p>Importar y organizar un conjunto de imágenes de hojas de níspero dentro de Label Studio para su análisis.</p></li>
+<li><p>Diseñar y configurar la interfaz de anotación para identificar, resaltar o delimitar características morfológicas de las hojas.</p></li>
+<li><p>Explicar paso a paso el proceso de anotación de imágenes, incluyendo selección de herramientas, tipos de etiquetas y registro de metadatos.</p></li>
+<li><p>Generar anotaciones precisas y consistentes que conformen un dataset estructurado y adecuado para análisis posteriores.</p></li>
+<li><p>Exportar los datos anotados en formatos útiles para programación y ciencia de datos.</p></li>
+</ol>
 </section>
 </section>
-<section id="desarrollo" class="level1" data-number="4">
-<h1 data-number="4"><span class="header-section-number">4</span> DESARROLLO</h1>
-<section id="recolección-y-organización-de-datos" class="level2" data-number="4.1">
-<h2 data-number="4.1" class="anchored" data-anchor-id="recolección-y-organización-de-datos"><span class="header-section-number">4.1</span> Recolección y organización de datos</h2>
+<section id="metodología" class="level1" data-number="4">
+<h1 data-number="4"><span class="header-section-number">4</span> METODOLOGÍA</h1>
+<p>La metodología empleada en este trabajo se desarrolló en cuatro etapas principales: preparación del material visual, configuración de la plataforma, proceso de anotación y exportación de datos. Cada fase se realizó con el objetivo de explicar de manera detallada el funcionamiento de Label Studio para la anotación de imágenes en proyectos de análisis de datos.</p>
+<section id="base-datos-area-ancho-y-alto" class="level2" data-number="4.1">
+<h2 data-number="4.1" class="anchored" data-anchor-id="base-datos-area-ancho-y-alto"><span class="header-section-number">4.1</span> Base datos area, ancho y alto</h2>
+<p><a href="https://docs.google.com/spreadsheets/d/1rY7HKKeU-Tlxh1TuSZSKPihBZTVV5Pgbj7mvBfiyOq0/edit?gid=433052962#gid=433052962" class="uri">https://docs.google.com/spreadsheets/d/1rY7HKKeU-Tlxh1TuSZSKPihBZTVV5Pgbj7mvBfiyOq0/edit?gid=433052962#gid=433052962</a></p>
 </section>
-<section id="librerías" class="level2" data-number="4.2">
-<h2 data-number="4.2" class="anchored" data-anchor-id="librerías"><span class="header-section-number">4.2</span> Librerías</h2>
+<section id="etiquetas" class="level2" data-number="4.2">
+<h2 data-number="4.2" class="anchored" data-anchor-id="etiquetas"><span class="header-section-number">4.2</span> Etiquetas</h2>
+<p>file:///C:/Users/HP/Desktop/JOSUE-2025/PROGRAMACION/Trabajos%20unid3/Grupo3_tarea-1_hithub/labels.pdf</p>
 </section>
-<section id="cargar-base-de-datos" class="level2" data-number="4.3">
-<h2 data-number="4.3" class="anchored" data-anchor-id="cargar-base-de-datos"><span class="header-section-number">4.3</span> Cargar base de datos</h2>
-<section id="comparación-de-medias" class="level3" data-number="4.3.1">
-<h3 data-number="4.3.1" class="anchored" data-anchor-id="comparación-de-medias"><span class="header-section-number">4.3.1</span> Comparación de medias</h3>
+<section id="recolección-y-preparación-de-las-imágenes" class="level2" data-number="4.3">
+<h2 data-number="4.3" class="anchored" data-anchor-id="recolección-y-preparación-de-las-imágenes"><span class="header-section-number">4.3</span> Recolección y preparación de las imágenes</h2>
+<p>Se recolectaron hojas de níspero (Eriobotrya japonica) en diferentes estados morfológicos para asegurar variabilidad dentro del dataset.</p>
+<p>Las hojas se fotografiaron sobre un fondo uniforme para facilitar su identificación en el proceso de anotación.</p>
+<p>Las imágenes fueron guardadas en formato PNG, compatibles con Label Studio.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/imaje_etiquet.png" class="img-fluid quarto-figure quarto-figure-center figure-img"></p>
+</figure>
+</div>
+<p><a href="https://docs.google.com/document/d/1hURhnhOa9-l2D2A5M6_KLxyzQZK8sHNOtXgtDTQrhC8/edit?tab=t.0" class="uri">https://docs.google.com/document/d/1hURhnhOa9-l2D2A5M6_KLxyzQZK8sHNOtXgtDTQrhC8/edit?tab=t.0</a></p>
 </section>
-<section id="comparación-de-medias-1" class="level3" data-number="4.3.2">
-<h3 data-number="4.3.2" class="anchored" data-anchor-id="comparación-de-medias-1"><span class="header-section-number">4.3.2</span> Comparación de medias</h3>
+<section id="configuración-de-label-studio" class="level2" data-number="4.4">
+<h2 data-number="4.4" class="anchored" data-anchor-id="configuración-de-label-studio"><span class="header-section-number">4.4</span> Configuración de Label Studio</h2>
+<p>-Se creó un nuevo proyecto dentro de Label Studio especificando el título, descripción y tipo de tarea.</p>
+<p>-Se importaron todas las imágenes de hojas de níspero mediante la opción de carga local.</p>
+<p>Se configuró la interfaz de anotación seleccionando las herramientas adecuadas (por Polygon).</p>
+<p>-Se definió un conjunto de etiquetas (labels), como:</p>
+<p>-Hoja completa</p>
+<p>-Scala (moneda)</p>
+<p><a href="https://docs.google.com/document/d/1hURhnhOa9-l2D2A5M6_KLxyzQZK8sHNOtXgtDTQrhC8/edit?tab=t.ivrc95isks3j" class="uri">https://docs.google.com/document/d/1hURhnhOa9-l2D2A5M6_KLxyzQZK8sHNOtXgtDTQrhC8/edit?tab=t.ivrc95isks3j</a></p>
+<p>Se guardó la plantilla XML generada automáticamente por la plataforma.</p>
 </section>
+<section id="proceso-de-anotación-de-imágenes" class="level2" data-number="4.5">
+<h2 data-number="4.5" class="anchored" data-anchor-id="proceso-de-anotación-de-imágenes"><span class="header-section-number">4.5</span> Proceso de anotación de imágenes</h2>
+<p>Cada imagen fue visualizada de manera individual dentro del entorno de Label Studio.</p>
+<p>Se seleccionó la herramienta de anotación necesaria según la característica que se deseaba delimitar (polígono).</p>
+<p>Se explicó el procedimiento paso a paso para marcar los elementos de interés.</p>
+<p>Para cada anotación se asignó la etiqueta correspondiente y se verificó su precisión antes de continuar con la siguiente imagen.</p>
+<p>Se registraron metadatos relevantes, como el nombre de la imagen, tipo de etiqueta y coordenadas generadas por el sistema.</p>
+<p>Todo el proceso fue documentado para facilitar su explicación en el informe.</p>
+</section>
+<section id="exportación-y-organización-de-los-datos-anotados" class="level2" data-number="4.6">
+<h2 data-number="4.6" class="anchored" data-anchor-id="exportación-y-organización-de-los-datos-anotados"><span class="header-section-number">4.6</span> Exportación y organización de los datos anotados</h2>
+<p>Una vez completada la anotación del conjunto de imágenes, se utilizó la opción de Export en Label Studio.</p>
+<p>Los datos se exportaron en formatos compatibles con análisis posterior, como YOLO whith images con el nombre “Etiquetado”.</p>
+<p>Repositorio :</p>
+<p><a href="https://github.com/7342664321-bot/LabelStudio_G3.git" class="uri">https://github.com/7342664321-bot/LabelStudio_G3.git</a></p>
 </section>
 </section>
 <section id="conclusiones" class="level1" data-number="5">
 <h1 data-number="5"><span class="header-section-number">5</span> CONCLUSIONES</h1>
-</section>
-<section id="referencias" class="level1" data-number="6">
-<h1 data-number="6"><span class="header-section-number">6</span> REFERENCIAS</h1>
-<!-- -->
-
+<p>La anotación de imágenes realizada con Label Studio sobre el conjunto de hojas de níspero (Eriobotrya japonica) demuestra cómo un flujo de trabajo estructurado y reproducible mejora la calidad de los datos para proyectos de visión por computadora y análisis agronómico. Mediante la definición clara de etiquetas (Hoja y Escala), el uso de polígonos para delimitar contornos y la vinculación explícita entre escala y hoja, se generó un dataset consistente que facilita medidas cuantitativas (área, largo, ancho) al convertir píxeles a unidades reales usando la moneda como referencia. La configuración del proyecto, la documentación del proceso de anotación y la exportación en formatos compatibles (JSON / YOLO, entre otros) aseguran interoperabilidad con herramientas de programación y modelos de aprendizaje automático.</p>
+<p>Además, el procedimiento aplicado permite detectar y corregir sesgos en la recolección de imágenes (iluminación, fondo, orientación) y estandarizar metadatos, lo que incrementa la fiabilidad de análisis posteriores como clasificación de daños o estimación de biomasa foliar. En resumen, el uso de Label Studio en este trabajo no solo facilita la creación de anotaciones precisas sino que también habilita el desarrollo de modelos predictivos útiles para la agricultura de precisión.</p>
 </section>
 
 </main>
@@ -286,57 +287,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         container: window.document.getElementById('quarto-embedded-source-code-modal')
       });
       clipboardModal.on('success', onCopySuccess);
-    }
-    const viewSource = window.document.getElementById('quarto-view-source') ||
-                       window.document.getElementById('quarto-code-tools-source');
-    if (viewSource) {
-      const sourceUrl = viewSource.getAttribute("data-quarto-source-url");
-      viewSource.addEventListener("click", function(e) {
-        if (sourceUrl) {
-          // rstudio viewer pane
-          if (/\bcapabilities=\b/.test(window.location)) {
-            window.open(sourceUrl);
-          } else {
-            window.location.href = sourceUrl;
-          }
-        } else {
-          const modal = new bootstrap.Modal(document.getElementById('quarto-embedded-source-code-modal'));
-          modal.show();
-        }
-        return false;
-      });
-    }
-    function toggleCodeHandler(show) {
-      return function(e) {
-        const detailsSrc = window.document.querySelectorAll(".cell > details > .sourceCode");
-        for (let i=0; i<detailsSrc.length; i++) {
-          const details = detailsSrc[i].parentElement;
-          if (show) {
-            details.open = true;
-          } else {
-            details.removeAttribute("open");
-          }
-        }
-        const cellCodeDivs = window.document.querySelectorAll(".cell > .sourceCode");
-        const fromCls = show ? "hidden" : "unhidden";
-        const toCls = show ? "unhidden" : "hidden";
-        for (let i=0; i<cellCodeDivs.length; i++) {
-          const codeDiv = cellCodeDivs[i];
-          if (codeDiv.classList.contains(fromCls)) {
-            codeDiv.classList.remove(fromCls);
-            codeDiv.classList.add(toCls);
-          } 
-        }
-        return false;
-      }
-    }
-    const hideAllCode = window.document.getElementById("quarto-hide-all-code");
-    if (hideAllCode) {
-      hideAllCode.addEventListener("click", toggleCodeHandler(false));
-    }
-    const showAllCode = window.document.getElementById("quarto-show-all-code");
-    if (showAllCode) {
-      showAllCode.addEventListener("click", toggleCodeHandler(true));
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
@@ -666,81 +616,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       }
     }
   });
-  </script><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
-<div class="sourceCode" id="cb1" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "“Anotación de Imágenes de Hojas de Níspero con Label Studio"</span></span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="an">author:</span><span class="co"> "Grupo 3"</span></span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="an">date:</span><span class="co"> "`r Sys.Date()`"</span></span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="an">format:</span><span class="co"> </span></span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="co">  html:</span></span>
-<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="co">    toc: true          </span></span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="co">    toc-depth: 3      </span></span>
-<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="co">    theme: cosmo       </span></span>
-<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="co">    toc-location: left </span></span>
-<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="co">    number-sections: true</span></span>
-<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="co">    code-fold: true    </span></span>
-<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="co">    code-tools: true   </span></span>
-<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="co">    smooth-scroll: true</span></span>
-<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="co">    page-layout: full</span></span>
-<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="an">editor:</span><span class="co"> visual</span></span>
-<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a><span class="an">execute:</span></span>
-<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a><span class="co">  echo: true</span></span>
-<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a><span class="co">  warning: false</span></span>
-<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a><span class="co">  message: false</span></span>
-<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
-<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="al">![](https://canada1.discourse-cdn.com/flex035/uploads/labelstudio/original/1X/086f547248a057974474bb3cb37e13996c6e8291.png)</span>{width=90%} <span class="pp">|</span> <span class="al">![](https://www.guiadearbolado.com.ar/wp-content/uploads/que-es-el-nispero-en-argentina.webp)</span>{width=90%} <span class="pp">|</span></span>
-<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a><span class="pp">|-------------------------------|-------------------------------|</span></span>
-<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span>                       <span class="pp">|</span>                         <span class="pp">|</span></span>
-<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a><span class="at">&gt; *“Anotación de Imágenes de Hojas de Níspero con Label Studio.*</span></span>
-<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a><span class="fu"># INTEGRANTES G1</span></span>
-<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a><span class="ss">1.  </span>Colunche Vasquez Josue</span>
-<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a><span class="ss">2.  </span></span>
-<span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a><span class="ss">3.  </span></span>
-<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a><span class="ss">4.  </span></span>
-<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a><span class="ss">5.  </span></span>
-<span id="cb1-37"><a href="#cb1-37" aria-hidden="true" tabindex="-1"></a><span class="ss">6.  </span></span>
-<span id="cb1-38"><a href="#cb1-38" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-39"><a href="#cb1-39" aria-hidden="true" tabindex="-1"></a><span class="fu"># INTRODUCCIÓN</span></span>
-<span id="cb1-40"><a href="#cb1-40" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-41"><a href="#cb1-41" aria-hidden="true" tabindex="-1"></a>El análisis de imágenes se ha convertido en una herramienta fundamental dentro del procesamiento de datos y la inteligencia artificial, especialmente en proyectos que requieren identificar, clasificar o medir características presentes en fotografías. En este contexto, la anotación de imágenes es un paso clave, ya que permite definir de manera precisa qué elementos deben ser reconocidos por futuros modelos de aprendizaje automático.</span>
-<span id="cb1-42"><a href="#cb1-42" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-43"><a href="#cb1-43" aria-hidden="true" tabindex="-1"></a>Label Studio es una plataforma web de código abierto diseñada para facilitar la anotación de diferentes tipos de datos, entre ellos imágenes. Su uso permite crear etiquetas, marcar regiones específicas, clasificar estados o identificar patrones visuales con gran exactitud. Esta herramienta es ampliamente utilizada en proyectos de visión por computadora debido a su flexibilidad, facilidad de uso y capacidad de exportar anotaciones en formatos compatibles con modelos de inteligencia artificial.</span>
-<span id="cb1-44"><a href="#cb1-44" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-45"><a href="#cb1-45" aria-hidden="true" tabindex="-1"></a>En el presente trabajo se realiza la anotación de imágenes de hojas de níspero, con el objetivo de generar un conjunto de datos estructurado que permita identificar características visuales como formas, bordes, manchas o posibles alteraciones presentes en las hojas. Mediante el uso de Label Studio, se establece un proceso sistemático de etiquetado que proporciona datos organizados y listos para ser utilizados en análisis posteriores o en el entrenamiento de modelos de clasificación y segmentación.</span>
-<span id="cb1-46"><a href="#cb1-46" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-47"><a href="#cb1-47" aria-hidden="true" tabindex="-1"></a>Este trabajo permite comprender la importancia del etiquetado preciso en la preparación de datos, a la vez que muestra el valor de herramientas digitales como Label Studio en proyectos de programación, análisis visual y ciencia de datos.</span>
-<span id="cb1-48"><a href="#cb1-48" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-49"><a href="#cb1-49" aria-hidden="true" tabindex="-1"></a><span class="fu"># OBJETIVOS</span></span>
-<span id="cb1-50"><a href="#cb1-50" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-51"><a href="#cb1-51" aria-hidden="true" tabindex="-1"></a><span class="fu">## General</span></span>
-<span id="cb1-52"><a href="#cb1-52" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-53"><a href="#cb1-53" aria-hidden="true" tabindex="-1"></a><span class="fu">## Específicos</span></span>
-<span id="cb1-54"><a href="#cb1-54" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-55"><a href="#cb1-55" aria-hidden="true" tabindex="-1"></a><span class="fu"># DESARROLLO</span></span>
-<span id="cb1-56"><a href="#cb1-56" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-57"><a href="#cb1-57" aria-hidden="true" tabindex="-1"></a><span class="fu">## Recolección y organización de datos</span></span>
-<span id="cb1-58"><a href="#cb1-58" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-59"><a href="#cb1-59" aria-hidden="true" tabindex="-1"></a><span class="fu">## Librerías</span></span>
-<span id="cb1-60"><a href="#cb1-60" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-61"><a href="#cb1-61" aria-hidden="true" tabindex="-1"></a><span class="fu">## Cargar base de datos</span></span>
-<span id="cb1-62"><a href="#cb1-62" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-63"><a href="#cb1-63" aria-hidden="true" tabindex="-1"></a><span class="fu">### Comparación de medias</span></span>
-<span id="cb1-64"><a href="#cb1-64" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-65"><a href="#cb1-65" aria-hidden="true" tabindex="-1"></a><span class="fu">### Comparación de medias</span></span>
-<span id="cb1-66"><a href="#cb1-66" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-67"><a href="#cb1-67" aria-hidden="true" tabindex="-1"></a><span class="fu"># CONCLUSIONES</span></span>
-<span id="cb1-68"><a href="#cb1-68" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-69"><a href="#cb1-69" aria-hidden="true" tabindex="-1"></a><span class="fu"># REFERENCIAS</span></span></code><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></pre></div>
-</div></div></div></div></div>
+  </script>
 </div> <!-- /content -->
 
 
 
 
-<script src="index_files/libs/quarto-html/zenscroll-min.js"></script>
 </body></html>
