@@ -1,7 +1,6 @@
 ---
-title: "“Uso de Label Studio como Sistema de Etiquetado de Imágenes de hojas de Níspero (*Eriobotrya japonica*)para Modelos de Aprendizaje Automático"
+title: "Uso de Label Studio como Sistema de Etiquetado de Imágenes de hojas de Níspero (*Eriobotrya japonica*)para Modelos de Aprendizaje Automático"
 author: "Grupo 3"
-date: "`r Sys.Date()`"
 format:
   html:
     toc: true
@@ -14,6 +13,7 @@ execute:
   warning: false
   message: false
 ---
+
 | ![](https://canada1.discourse-cdn.com/flex035/uploads/labelstudio/original/1X/086f547248a057974474bb3cb37e13996c6e8291.png){width=90%} | ![](https://www.guiadearbolado.com.ar/wp-content/uploads/que-es-el-nispero-en-argentina.webp){width=90%} |
 |-------------------------------|-------------------------------|
 |                       |                         |
@@ -22,12 +22,12 @@ execute:
 
 # INTEGRANTES G3
 
-1.  Colunche Vasquez Josue
-2.  
-3.  
-4.  
-5.  
-6.  
+1. COLUNCHE VASQUEZ JOSUE JHONATAN 
+2. SANCHEZ ALVARADO RUBEN
+3. RAMOS BRICEÑO IVAN
+4. TOMAPASCA LÓPEZ FRANK 
+5. DELGADO GOMEZ MARK ANTHONY
+6. CUBAS FERNANDEZ MIKEY DIDU
 
 # INTRODUCCIÓN
 
@@ -125,11 +125,8 @@ Repositorio :
 
 <https://github.com/7342664321-bot/LabelStudio_G3.git>
 
-
 # CONCLUSIONES
 
 La anotación de imágenes realizada con Label Studio sobre el conjunto de hojas de níspero (Eriobotrya japonica) demuestra cómo un flujo de trabajo estructurado y reproducible mejora la calidad de los datos para proyectos de visión por computadora y análisis agronómico. Mediante la definición clara de etiquetas (Hoja y Escala), el uso de polígonos para delimitar contornos y la vinculación explícita entre escala y hoja, se generó un dataset consistente que facilita medidas cuantitativas (área, largo, ancho) al convertir píxeles a unidades reales usando la moneda como referencia. La configuración del proyecto, la documentación del proceso de anotación y la exportación en formatos compatibles (JSON / YOLO, entre otros) aseguran interoperabilidad con herramientas de programación y modelos de aprendizaje automático.
 
 Además, el procedimiento aplicado permite detectar y corregir sesgos en la recolección de imágenes (iluminación, fondo, orientación) y estandarizar metadatos, lo que incrementa la fiabilidad de análisis posteriores como clasificación de daños o estimación de biomasa foliar. En resumen, el uso de Label Studio en este trabajo no solo facilita la creación de anotaciones precisas sino que también habilita el desarrollo de modelos predictivos útiles para la agricultura de precisión.
-
-
