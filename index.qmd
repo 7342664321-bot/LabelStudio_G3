@@ -1,51 +1,110 @@
 ---
-title: "Uso de Label Studio como Sistema de Etiquetado de Imágenes de hojas de Níspero (*Eriobotrya japonica*)para Modelos de Aprendizaje Automático"
-author: "Grupo 3"
+title: "Uso de Label Studio como Sistema de Etiquetado de Imágenes de hojas de Níspero (*Eriobotrya japonica*) para Modelos de Aprendizaje Automático"
+author: "Grupo G3"
 format:
   html:
     toc: true
-    theme: cosmo
     toc-location: left
+    theme: cosmo
     number-sections: true
+    title-block-banner: "untrm1.png"
+    css: styles.css
+    smooth-scroll: true
 editor: visual
 execute:
   echo: true
   warning: false
   message: false
+  
 ---
 
-| ![](https://canada1.discourse-cdn.com/flex035/uploads/labelstudio/original/1X/086f547248a057974474bb3cb37e13996c6e8291.png){width=90%} | ![](https://www.guiadearbolado.com.ar/wp-content/uploads/que-es-el-nispero-en-argentina.webp){width=90%} |
-|-------------------------------|-------------------------------|
-|                       |                         |
+<!-- 🔵 MENÚ SUPERIOR PERSONALIZADO -->
+<nav class="custom-nav">
+  <ul>
+    <li><a href="#inicio">🏠 Inicio</a></li>
+    <li><a href="#introduccion">📘 Introducción</a></li>
+    <li><a href="#materiales">🧪 Materiales y Métodos</a></li>
+    <li><a href="#analisis">📊 Análisis de Datos</a></li>
+    <li><a href="#resultados">📈 Resultados y Discusión</a></li>
+    <li><a href="#conclusiones">📝 Conclusiones</a></li>
+    <li><a href="#referencias">📚 Referencias</a></li>
+  </ul>
+</nav>
+
+
+## 🧪 Sobre el Proyecto {#proyecto}
+
+## 📸 Dataset de Imágenes {#dataset}
+
+## 🤖 Modelo de IA {#modelo}
+
+## 📥 Resultados {#resultados}
+
+## Inicio {#inicio}
+
+## Introducción {#introduccion}
+
+## Materiales y Métodos {#materiales}
+
+## Resultados y Discusión {#resultados}
+
+## Conclusiones {#conclusiones}
+
+## Referencias {#referencias}
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const sections = document.querySelectorAll("section, h2, h3");
+  const navLinks = document.querySelectorAll(".custom-nav a");
+
+  window.addEventListener("scroll", () => {
+    let current = "";
+
+    sections.forEach(sec => {
+      const top = sec.offsetTop - 120;
+      if (pageYOffset >= top) {
+        if (sec.id) current = sec.id;
+      }
+    });
+
+    navLinks.forEach(link => {
+      link.classList.remove("active");
+      if (link.getAttribute("href") === "#" + current) {
+        link.classList.add("active");
+      }
+    });
+  });
+});
+</script>
+
+
 
 > *“Anotación de Imágenes de Hojas de Níspero con Label Studio.*
 
 # INTEGRANTES G3
 
-1. COLUNCHE VASQUEZ JOSUE JHONATAN 
-2. SANCHEZ ALVARADO RUBEN
-3. RAMOS BRICEÑO IVAN
-4. TOMAPASCA LÓPEZ FRANK 
-5. DELGADO GOMEZ MARK ANTHONY
-6. CUBAS FERNANDEZ MIKEY DIDU
+1.  COLUNCHE VASQUEZ JOSUE JHONATAN
+2.  SANCHEZ ALVARADO RUBEN
+3.  RAMOS BRICEÑO IVAN
+4.  TOMAPASCA LÓPEZ FRANK
+5.  DELGADO GOMEZ MARK ANTHONY
+6.  CUBAS FERNANDEZ MIKEY DIDU
 
 # INTRODUCCIÓN
 
-El análisis de imágenes se ha convertido en una herramienta fundamental dentro del procesamiento de datos y la inteligencia artificial, especialmente en proyectos que requieren identificar, clasificar o medir características presentes en fotografías. En este contexto, la anotación de imágenes es un paso clave, ya que permite definir de manera precisa qué elementos deben ser reconocidos por futuros modelos de aprendizaje automático.
-
-Label Studio es una plataforma web de código abierto diseñada para facilitar la anotación de diferentes tipos de datos, entre ellos imágenes. Su uso permite crear etiquetas, marcar regiones específicas, clasificar estados o identificar patrones visuales con gran exactitud. Esta herramienta es ampliamente utilizada en proyectos de visión por computadora debido a su flexibilidad, facilidad de uso y capacidad de exportar anotaciones en formatos compatibles con modelos de inteligencia artificial.
-
-En el presente trabajo se utiliza Label Studio para la anotación de imágenes de hojas de níspero (Eriobotrya japonica), un cultivo frutal de importancia en diversas regiones. Las imágenes recopiladas representan distintas variaciones morfológicas de las hojas, lo que permite crear un conjunto de datos estructurado que puede emplearse posteriormente en tareas de clasificación, identificación de daños, detección de anomalías o análisis agronómico. La integración de herramientas de anotación como Label Studio contribuye a mejorar la calidad del procesamiento de datos y abre la posibilidad de desarrollar modelos predictivos aplicados a la agricultura de precisión..
-
-Este trabajo permite comprender la importancia del etiquetado preciso en la preparación de datos, a la vez que muestra el valor de herramientas digitales como Label Studio en proyectos de programación, análisis visual y ciencia de datos.
+![](images/etiqueta1.png)
 
 # OBJETIVOS
 
 ## General
 
+![](https://img.freepik.com/vector-gratis/gestion-personal-definicion-perspectivas-orientacion-objetivos-organizacion-trabajo-equipo-coach-negocios-ejecutivo-empresa-personajes-dibujos-animados-personal_335657-2967.jpg){width="6.6cm"} ![](https://blog.roboflow.com/content/images/2024/04/image-921.webp){width="9.8cm"}
+
 Explicar el proceso de anotación de imágenes utilizando Label Studio, aplicándolo a un conjunto de imágenes de hojas de níspero (Eriobotrya japonica) para su posterior uso en análisis y proyectos de visión computacional.
 
 ## Específicos
+
+<img src="https://img.freepik.com/vector-premium/negocio_895423-938.jpg?semt=ais_hybrid" width="6.5cm"/> <img src="https://gevdin.com/wp-content/uploads/2024/01/drfygj.jpg" width="8.1cm" height="6.7cm"/>
 
 1.  Describir el funcionamiento general de Label Studio como plataforma de anotación de imágenes.
 
