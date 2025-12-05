@@ -65,7 +65,11 @@ Explicar el proceso de anotación de imágenes utilizando Label Studio, aplicán
 
 ## Específicos
 
-<img src="https://img.freepik.com/vector-premium/negocio_895423-938.jpg?semt=ais_hybrid" width="6.5cm"/> <img src="https://gevdin.com/wp-content/uploads/2024/01/drfygj.jpg" width="8.1cm" height="6.7cm"/>
+<div>
+
+![](https://img.freepik.com/vector-premium/negocio_895423-938.jpg?semt=ais_hybrid){width="5.8cm"} ![](https://gevdin.com/wp-content/uploads/2024/01/drfygj.jpg){width="10.2cm"}
+
+</div>
 
 1.  Describir el funcionamiento general de Label Studio como plataforma de anotación de imágenes.
 
@@ -212,7 +216,6 @@ La metodología empleada en este trabajo se desarrolló en cuatro etapas princip
 
 Definimos las categorias en nuestro caso es " hoja y moneda"
 
-
 ## **Etiquetado**
 
 Primero seleccione la etiqueta para comenzar a dibujar alrededor de las imágenes haciendo puntos.
@@ -251,7 +254,7 @@ Repositorio :
 
 <https://github.com/7342664321-bot/LabelStudio_G3.git>
 
-# RESULTADOS 
+# RESULTADOS
 
 <https://drive.google.com/drive/folders/12Rem_kDRw9Jcc2BgpgRblGLQz2I9FndM?usp=sharing>
 
