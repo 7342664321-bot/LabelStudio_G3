@@ -1,0 +1,8 @@
+---
+title: "Análisis de datos"
+format: html
+---
+
+# Análisis de datos
+
+Contenido aquí.

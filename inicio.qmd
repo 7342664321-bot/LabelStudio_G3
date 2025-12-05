@@ -1,0 +1,28 @@
+---
+title: "Inicio"
+format: html
+---
+
+# Bienvenido
+Aquí va el contenido de la página de inicio.
+
+## 🧪 Sobre el Proyecto {#proyecto}
+
+## 📸 Dataset de Imágenes {#dataset}
+
+## 🤖 Modelo de IA {#modelo}
+
+## 📥 Resultados {#resultados}
+## Inicio {#inicio}
+
+## Introducción {#introduccion}
+
+## Materiales y Métodos {#materiales}
+
+## Resultados y Discusión {#resultados}
+
+## Conclusiones {#conclusiones}
+
+## Referencias {#referencias}
+
+<div class="sticky-menu">

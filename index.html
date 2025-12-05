@@ -6,7 +6,6 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="Grupo G3">
 
 <title>Uso de Label Studio como Sistema de Etiquetado de Imágenes de hojas de Níspero (Eriobotrya japonica) para Modelos de Aprendizaje Automático</title>
 <style>
@@ -60,12 +59,6 @@ background-size: cover;
   
   <div class="quarto-title-meta">
 
-      <div>
-      <div class="quarto-title-meta-heading">Author</div>
-      <div class="quarto-title-meta-contents">
-               <p>Grupo G3 </p>
-            </div>
-    </div>
       
     
       
@@ -78,33 +71,41 @@ background-size: cover;
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#proyecto" id="toc-proyecto" class="nav-link active" data-scroll-target="#proyecto"><span class="header-section-number">0.1</span> 🧪 Sobre el Proyecto</a></li>
-  <li><a href="#dataset" id="toc-dataset" class="nav-link" data-scroll-target="#dataset"><span class="header-section-number">0.2</span> 📸 Dataset de Imágenes</a></li>
-  <li><a href="#modelo" id="toc-modelo" class="nav-link" data-scroll-target="#modelo"><span class="header-section-number">0.3</span> 🤖 Modelo de IA</a></li>
-  <li><a href="#resultados" id="toc-resultados" class="nav-link" data-scroll-target="#resultados"><span class="header-section-number">0.4</span> 📥 Resultados</a></li>
-  <li><a href="#inicio" id="toc-inicio" class="nav-link" data-scroll-target="#inicio"><span class="header-section-number">0.5</span> Inicio</a></li>
-  <li><a href="#introduccion" id="toc-introduccion" class="nav-link" data-scroll-target="#introduccion"><span class="header-section-number">0.6</span> Introducción</a></li>
-  <li><a href="#materiales" id="toc-materiales" class="nav-link" data-scroll-target="#materiales"><span class="header-section-number">0.7</span> Materiales y Métodos</a></li>
-  <li><a href="#resultados" id="toc-resultados" class="nav-link" data-scroll-target="#resultados"><span class="header-section-number">0.8</span> Resultados y Discusión</a></li>
-  <li><a href="#conclusiones" id="toc-conclusiones" class="nav-link" data-scroll-target="#conclusiones"><span class="header-section-number">0.9</span> Conclusiones</a></li>
-  <li><a href="#referencias" id="toc-referencias" class="nav-link" data-scroll-target="#referencias"><span class="header-section-number">0.10</span> Referencias</a></li>
-  <li><a href="#integrantes-g3" id="toc-integrantes-g3" class="nav-link" data-scroll-target="#integrantes-g3"><span class="header-section-number">1</span> INTEGRANTES G3</a></li>
+  <li><a href="#integrantes-g3" id="toc-integrantes-g3" class="nav-link active" data-scroll-target="#integrantes-g3"><span class="header-section-number">1</span> INTEGRANTES G3</a></li>
   <li><a href="#introducción" id="toc-introducción" class="nav-link" data-scroll-target="#introducción"><span class="header-section-number">2</span> INTRODUCCIÓN</a></li>
   <li><a href="#objetivos" id="toc-objetivos" class="nav-link" data-scroll-target="#objetivos"><span class="header-section-number">3</span> OBJETIVOS</a>
   <ul class="collapse">
   <li><a href="#general" id="toc-general" class="nav-link" data-scroll-target="#general"><span class="header-section-number">3.1</span> General</a></li>
   <li><a href="#específicos" id="toc-específicos" class="nav-link" data-scroll-target="#específicos"><span class="header-section-number">3.2</span> Específicos</a></li>
   </ul></li>
-  <li><a href="#metodología" id="toc-metodología" class="nav-link" data-scroll-target="#metodología"><span class="header-section-number">4</span> METODOLOGÍA</a>
+  <li><a href="#marco-teórico" id="toc-marco-teórico" class="nav-link" data-scroll-target="#marco-teórico"><span class="header-section-number">4</span> MARCO TEÓRICO</a>
   <ul class="collapse">
-  <li><a href="#base-datos-area-ancho-y-alto" id="toc-base-datos-area-ancho-y-alto" class="nav-link" data-scroll-target="#base-datos-area-ancho-y-alto"><span class="header-section-number">4.1</span> Base datos area, ancho y alto</a></li>
-  <li><a href="#etiquetas" id="toc-etiquetas" class="nav-link" data-scroll-target="#etiquetas"><span class="header-section-number">4.2</span> Etiquetas</a></li>
-  <li><a href="#recolección-y-preparación-de-las-imágenes" id="toc-recolección-y-preparación-de-las-imágenes" class="nav-link" data-scroll-target="#recolección-y-preparación-de-las-imágenes"><span class="header-section-number">4.3</span> Recolección y preparación de las imágenes</a></li>
-  <li><a href="#configuración-de-label-studio" id="toc-configuración-de-label-studio" class="nav-link" data-scroll-target="#configuración-de-label-studio"><span class="header-section-number">4.4</span> Configuración de Label Studio</a></li>
-  <li><a href="#proceso-de-anotación-de-imágenes" id="toc-proceso-de-anotación-de-imágenes" class="nav-link" data-scroll-target="#proceso-de-anotación-de-imágenes"><span class="header-section-number">4.5</span> Proceso de anotación de imágenes</a></li>
-  <li><a href="#exportación-y-organización-de-los-datos-anotados" id="toc-exportación-y-organización-de-los-datos-anotados" class="nav-link" data-scroll-target="#exportación-y-organización-de-los-datos-anotados"><span class="header-section-number">4.6</span> Exportación y organización de los datos anotados</a></li>
+  <li><a href="#qué-es-anaconda" id="toc-qué-es-anaconda" class="nav-link" data-scroll-target="#qué-es-anaconda"><span class="header-section-number">4.1</span> ¿Qué es Anaconda?</a></li>
+  <li><a href="#ejemplos-de-su-aplicación-en-la-agricultura" id="toc-ejemplos-de-su-aplicación-en-la-agricultura" class="nav-link" data-scroll-target="#ejemplos-de-su-aplicación-en-la-agricultura"><span class="header-section-number">4.2</span> Ejemplos de su aplicación en la agricultura</a></li>
+  <li><a href="#qué-es-label-studio" id="toc-qué-es-label-studio" class="nav-link" data-scroll-target="#qué-es-label-studio"><span class="header-section-number">4.3</span> ¿Qué es Label Studio?</a>
+  <ul class="collapse">
+  <li><a href="#características-principales" id="toc-características-principales" class="nav-link" data-scroll-target="#características-principales"><span class="header-section-number">4.3.1</span> Características principales:</a></li>
   </ul></li>
-  <li><a href="#conclusiones-1" id="toc-conclusiones-1" class="nav-link" data-scroll-target="#conclusiones-1"><span class="header-section-number">5</span> CONCLUSIONES</a></li>
+  </ul></li>
+  <li><a href="#data-adicional" id="toc-data-adicional" class="nav-link" data-scroll-target="#data-adicional"><span class="header-section-number">5</span> DATA ADICIONAL</a>
+  <ul class="collapse">
+  <li><a href="#base-datos-area-ancho-y-alto" id="toc-base-datos-area-ancho-y-alto" class="nav-link" data-scroll-target="#base-datos-area-ancho-y-alto"><span class="header-section-number">5.1</span> Base datos area, ancho y alto</a></li>
+  <li><a href="#recolección-y-preparación-de-las-imágenes" id="toc-recolección-y-preparación-de-las-imágenes" class="nav-link" data-scroll-target="#recolección-y-preparación-de-las-imágenes"><span class="header-section-number">5.2</span> Recolección y preparación de las imágenes</a></li>
+  </ul></li>
+  <li><a href="#metodología" id="toc-metodología" class="nav-link" data-scroll-target="#metodología"><span class="header-section-number">6</span> METODOLOGÍA</a>
+  <ul class="collapse">
+  <li><a href="#proceso-de-anotación-de-imágenes-utilizando-label-studio-aplicándolo-a-un-conjunto-de-imágenes-de-hojas-de-níspero-eriobotrya-japonica" id="toc-proceso-de-anotación-de-imágenes-utilizando-label-studio-aplicándolo-a-un-conjunto-de-imágenes-de-hojas-de-níspero-eriobotrya-japonica" class="nav-link" data-scroll-target="#proceso-de-anotación-de-imágenes-utilizando-label-studio-aplicándolo-a-un-conjunto-de-imágenes-de-hojas-de-níspero-eriobotrya-japonica"><span class="header-section-number">6.1</span> Proceso de anotación de imágenes utilizando Label Studio, aplicándolo a un conjunto de imágenes de hojas de níspero (Eriobotrya japonica)</a></li>
+  <li><a href="#crear-un-proyecto-llamado-etiquetado_imagenes-de-hojas-de-níspero." id="toc-crear-un-proyecto-llamado-etiquetado_imagenes-de-hojas-de-níspero." class="nav-link" data-scroll-target="#crear-un-proyecto-llamado-etiquetado_imagenes-de-hojas-de-níspero."><span class="header-section-number">6.2</span> Crear un proyecto: Llamado “Etiquetado_Imagenes de hojas de Níspero”.</a></li>
+  <li><a href="#subir-imágenes-imágenes-de-las-hojas-de-níspero" id="toc-subir-imágenes-imágenes-de-las-hojas-de-níspero" class="nav-link" data-scroll-target="#subir-imágenes-imágenes-de-las-hojas-de-níspero"><span class="header-section-number">6.3</span> <strong>Subir imágenes: Imágenes de las hojas de Níspero</strong></a></li>
+  <li><a href="#definir-tareas-de-etiquetado" id="toc-definir-tareas-de-etiquetado" class="nav-link" data-scroll-target="#definir-tareas-de-etiquetado"><span class="header-section-number">6.4</span> <strong>Definir tareas de etiquetado:</strong></a></li>
+  <li><a href="#etiquetado" id="toc-etiquetado" class="nav-link" data-scroll-target="#etiquetado"><span class="header-section-number">6.5</span> <strong>Etiquetado</strong></a></li>
+  <li><a href="#revisión-el-etiquetado-se-revisa-y-ajusta-según-sea-necesario" id="toc-revisión-el-etiquetado-se-revisa-y-ajusta-según-sea-necesario" class="nav-link" data-scroll-target="#revisión-el-etiquetado-se-revisa-y-ajusta-según-sea-necesario"><span class="header-section-number">6.6</span> <strong>Revisión: El etiquetado se revisa y ajusta según sea necesario</strong></a></li>
+  <li><a href="#proceso-de-anotación-de-imágenes" id="toc-proceso-de-anotación-de-imágenes" class="nav-link" data-scroll-target="#proceso-de-anotación-de-imágenes"><span class="header-section-number">6.7</span> Proceso de anotación de imágenes</a></li>
+  <li><a href="#exportación-y-organización-de-los-datos-anotados" id="toc-exportación-y-organización-de-los-datos-anotados" class="nav-link" data-scroll-target="#exportación-y-organización-de-los-datos-anotados"><span class="header-section-number">6.8</span> Exportación y organización de los datos anotados</a></li>
+  </ul></li>
+  <li><a href="#resultados" id="toc-resultados" class="nav-link" data-scroll-target="#resultados"><span class="header-section-number">7</span> RESULTADOS</a></li>
+  <li><a href="#conclusiones" id="toc-conclusiones" class="nav-link" data-scroll-target="#conclusiones"><span class="header-section-number">8</span> CONCLUSIONES</a></li>
+  <li><a href="#referencias" id="toc-referencias" class="nav-link" data-scroll-target="#referencias"><span class="header-section-number">9</span> REFERENCIAS</a></li>
   </ul>
 </nav>
 </div>
@@ -117,88 +118,34 @@ background-size: cover;
 
 
 <!-- 🔵 MENÚ SUPERIOR PERSONALIZADO -->
-<nav class="custom-nav">
+<nav class="custom-nav sticky">
 <ul>
 <li>
-<a href="#inicio">🏠 Inicio</a>
+<a href="inicio.html">🏠 Inicio</a>
 </li>
 <li>
-<a href="#introduccion">📘 Introducción</a>
+<a href="introduccion.html">📘 Introducción</a>
 </li>
 <li>
-<a href="#materiales">🧪 Materiales y Métodos</a>
+<a href="materiales.html">🧪 Materiales y Métodos</a>
 </li>
 <li>
-<a href="#analisis">📊 Análisis de Datos</a>
+<a href="analisis.html">📊 Análisis de Datos</a>
 </li>
 <li>
-<a href="#resultados">📈 Resultados y Discusión</a>
+<a href="resultados.html">📈 Resultados y Discusión</a>
 </li>
 <li>
-<a href="#conclusiones">📝 Conclusiones</a>
+<a href="conclusiones.html">📝 Conclusiones</a>
 </li>
 <li>
-<a href="#referencias">📚 Referencias</a>
+<a href="referencias.html">📚 Referencias</a>
 </li>
 </ul>
 </nav>
-<section id="proyecto" class="level2" data-number="0.1">
-<h2 data-number="0.1" class="anchored" data-anchor-id="proyecto"><span class="header-section-number">0.1</span> 🧪 Sobre el Proyecto</h2>
-</section>
-<section id="dataset" class="level2" data-number="0.2">
-<h2 data-number="0.2" class="anchored" data-anchor-id="dataset"><span class="header-section-number">0.2</span> 📸 Dataset de Imágenes</h2>
-</section>
-<section id="modelo" class="level2" data-number="0.3">
-<h2 data-number="0.3" class="anchored" data-anchor-id="modelo"><span class="header-section-number">0.3</span> 🤖 Modelo de IA</h2>
-</section>
-<section id="resultados" class="level2" data-number="0.4">
-<h2 data-number="0.4" class="anchored" data-anchor-id="resultados"><span class="header-section-number">0.4</span> 📥 Resultados</h2>
-</section>
-<section id="inicio" class="level2" data-number="0.5">
-<h2 data-number="0.5" class="anchored" data-anchor-id="inicio"><span class="header-section-number">0.5</span> Inicio</h2>
-</section>
-<section id="introduccion" class="level2" data-number="0.6">
-<h2 data-number="0.6" class="anchored" data-anchor-id="introduccion"><span class="header-section-number">0.6</span> Introducción</h2>
-</section>
-<section id="materiales" class="level2" data-number="0.7">
-<h2 data-number="0.7" class="anchored" data-anchor-id="materiales"><span class="header-section-number">0.7</span> Materiales y Métodos</h2>
-</section>
-<section id="resultados" class="level2" data-number="0.8">
-<h2 data-number="0.8" class="anchored" data-anchor-id="resultados"><span class="header-section-number">0.8</span> Resultados y Discusión</h2>
-</section>
-<section id="conclusiones" class="level2" data-number="0.9">
-<h2 data-number="0.9" class="anchored" data-anchor-id="conclusiones"><span class="header-section-number">0.9</span> Conclusiones</h2>
-</section>
-<section id="referencias" class="level2" data-number="0.10">
-<h2 data-number="0.10" class="anchored" data-anchor-id="referencias"><span class="header-section-number">0.10</span> Referencias</h2>
-<script>
-document.addEventListener("DOMContentLoaded", function() {
-  const sections = document.querySelectorAll("section, h2, h3");
-  const navLinks = document.querySelectorAll(".custom-nav a");
-
-  window.addEventListener("scroll", () => {
-    let current = "";
-
-    sections.forEach(sec => {
-      const top = sec.offsetTop - 120;
-      if (pageYOffset >= top) {
-        if (sec.id) current = sec.id;
-      }
-    });
-
-    navLinks.forEach(link => {
-      link.classList.remove("active");
-      if (link.getAttribute("href") === "#" + current) {
-        link.classList.add("active");
-      }
-    });
-  });
-});
-</script>
 <blockquote class="blockquote">
 <p><em>“Anotación de Imágenes de Hojas de Níspero con Label Studio.</em></p>
 </blockquote>
-</section>
 <section id="integrantes-g3" class="level1" data-number="1">
 <h1 data-number="1"><span class="header-section-number">1</span> INTEGRANTES G3</h1>
 <ol type="1">
@@ -234,19 +181,94 @@ document.addEventListener("DOMContentLoaded", function() {
 </ol>
 </section>
 </section>
-<section id="metodología" class="level1" data-number="4">
-<h1 data-number="4"><span class="header-section-number">4</span> METODOLOGÍA</h1>
-<p>La metodología empleada en este trabajo se desarrolló en cuatro etapas principales: preparación del material visual, configuración de la plataforma, proceso de anotación y exportación de datos. Cada fase se realizó con el objetivo de explicar de manera detallada el funcionamiento de Label Studio para la anotación de imágenes en proyectos de análisis de datos.</p>
-<section id="base-datos-area-ancho-y-alto" class="level2" data-number="4.1">
-<h2 data-number="4.1" class="anchored" data-anchor-id="base-datos-area-ancho-y-alto"><span class="header-section-number">4.1</span> Base datos area, ancho y alto</h2>
+<section id="marco-teórico" class="level1" data-number="4">
+<h1 data-number="4"><span class="header-section-number">4</span> MARCO TEÓRICO</h1>
+<section id="qué-es-anaconda" class="level2" data-number="4.1">
+<h2 data-number="4.1" class="anchored" data-anchor-id="qué-es-anaconda"><span class="header-section-number">4.1</span> ¿Qué es Anaconda?</h2>
+<p><img src="https://elpythonista.com/wp-content/uploads/2020/10/Anaconda-entrada-hd.jpg" class="img-fluid"></p>
+<p>Anaconda Python es la herramienta ideal para gestionar y desarrollar proyectos en Python. Con Anaconda Python, los programadores tienen acceso a un entorno de desarrollo integrado (IDE) que les permite escribir, depurar y ejecutar código Python de manera eficiente (JMJ Informático, s.f.).</p>
+<p>Anaconda ofrece una distribución de Python (y R) pensada para la computación científica, facilitando considerablemente la configuración de un entorno adecuado para investigación y análisis de datos (Rolon-Mérette et al., 2020).Esa distribución incluye un gestor de paquetes y entornos, conda, que simplifica la instalación, actualización y administración de bibliotecas y dependencias necesarias. (Rolon-Mérette et al., 2020)</p>
+<p>Asimismo, la instalación básica de Anaconda ya trae incorporadas numerosas librerías científicas — tales como librerías de cálculo, análisis de datos y visores — lo que permite al investigador comenzar a trabajar de inmediato sin tener que instalar manualmente decenas de paquetes. (Descripciones de la distribución de Anaconda)</p>
+<p>Además, Anaconda facilita la creación de entornos aislados, lo que ayuda a mantener consistencia en los proyectos, evitar conflictos de versiones y garantizar reproducibilidad — algo fundamental cuando los proyectos se comparten o migran entre distintos sistemas o colaboradores. (Rolon-Mérette et al., 2020; gestión de entornos con conda) TQMP +1 Por todos estos motivos, Anaconda aparece como una herramienta integral y conveniente para el desarrollo de proyectos en Python orientados a la investigación, ciencia de datos o cómputo científico, ofreciendo un entorno listo para trabajar, con control de dependencias y fácil administración. (Resumen de las ventajas de Anaconda).</p>
+</section>
+<section id="ejemplos-de-su-aplicación-en-la-agricultura" class="level2" data-number="4.2">
+<h2 data-number="4.2" class="anchored" data-anchor-id="ejemplos-de-su-aplicación-en-la-agricultura"><span class="header-section-number">4.2</span> Ejemplos de su aplicación en la agricultura</h2>
+<ol type="1">
+<li>Análisis de datos agrícolas</li>
+<li>Monitoreo de cultivos</li>
+<li>Agricultura de precisión</li>
+<li>Modelado y predicción de clima</li>
+<li>Gestión de recursos</li>
+</ol>
+</section>
+<section id="qué-es-label-studio" class="level2" data-number="4.3">
+<h2 data-number="4.3" class="anchored" data-anchor-id="qué-es-label-studio"><span class="header-section-number">4.3</span> ¿Qué es Label Studio?</h2>
+<p><img src="label.png" class="img-fluid" style="width:34.9cm"></p>
+<p>Label Studio es una plataforma de código abierto diseñada para la anotación de datos multimodales, que permite crear conjuntos de entrenamiento de alta calidad para modelos de inteligencia artificial mediante interfaces configurables y herramientas de apoyo al etiquetado (Heartex, s.f.). En el ámbito agrícola, su uso resulta especialmente valioso porque se integra con enfoques de label-efficient learning, los cuales permiten entrenar modelos para clasificación de enfermedades, reconocimiento de malezas y análisis de cultivos aun cuando se dispone de pocos datos etiquetados, reduciendo los costos de anotación manual (Zhang et al., 2023). Asimismo, Label Studio es ampliamente utilizado en investigaciones científicas de diversas disciplinas, donde funciona como un motor flexible para la anotación estructurada y reproducible de imágenes y otros tipos de datos, favoreciendo procesos avanzados de clasificación y análisis (Singh et al., 2023).</p>
+<section id="características-principales" class="level3" data-number="4.3.1">
+<h3 data-number="4.3.1" class="anchored" data-anchor-id="características-principales"><span class="header-section-number">4.3.1</span> Características principales:</h3>
+<ol type="1">
+<li><p>Soporta múltiples tipos de datos: Imágenes, texto, audio, video y más.</p></li>
+<li><p>Interfaz personalizable: Los usuarios pueden crear sus propios flujos de trabajo y definir el tipo de anotación que se requiere (por ejemplo, etiquetar objetos en una imagen, o clasificar texto).</p></li>
+<li><p>Integración con modelos de aprendizaje automático: Se puede conectar con modelos preexistentes para realizar anotaciones automáticas y luego corregirlas manualmente.</p></li>
+<li><p>Gestión de equipos: Permite trabajar en equipo, asignar tareas a diferentes personas y realizar un seguimiento del progreso.</p></li>
+</ol>
+<p><strong>Instalación:</strong></p>
+<p>Label Studio se puede instalar en un servidor local o ejecutarse en la nube. La instalación local se puede hacer usando el paquete con pip: Copiar código : pip install label-studio</p>
+<p><img src="label1.jfif" class="img-fluid" style="width:11.4cm"></p>
+<p><strong>Cómo iniciar Label-Studio:</strong></p>
+<ol type="1">
+<li>Abrir el terminal de Anaconda Prompt</li>
+</ol>
+<p><img src="label2.jfif" class="img-fluid" style="width:25.9cm"></p>
+<p>2.Instalar e iniciar</p>
+<p>En el terminal ejecutamps los siguentes codigos, paso por paso:</p>
+<ol type="a">
+<li>conda create -n labelstudio_env python=3.10</li>
+<li>conda activate labelstudio_env</li>
+<li>pip install label-studio</li>
+<li>label-studio</li>
+</ol>
+<p>-Consideracion adicional: para cuardar todo lo que trabajas en labelstudio en el terminal das control c, y se guarda tu proyecto.Si cierras tu termial para iniciar nuevamente a tu proyecto ejecutas el comand “label-studio” y nuevamente sigues trabajando.</p>
+<p><img src="label3.png" class="img-fluid" style="width:19.3cm"></p>
+<p>Al ejecutar estos códigos te manda la servidor y lo viculas con tu correo o cuenta si ya tienes.</p>
+<p><img src="label4.png" class="img-fluid" style="width:35.7cm"></p>
+<ol start="3" type="1">
+<li><strong>Creación de un Proyecto:</strong></li>
+</ol>
+<p>Después de instalar Label Studio, puede iniciar la aplicación con el siguiente comando: Copiar código :label-studio</p>
+<p>Esto abrirá la aplicación en un navegador web donde puedes crear un nuevo proyecto. Un proyecto en Label Studio consiste en una colección de datos que vas a etiquetar.</p>
+<p><img src="label5.png" class="img-fluid"></p>
+<ol start="4" type="1">
+<li><strong>Configuración del tipo de etiquetado:</strong></li>
+</ol>
+<p>Cuando creas un proyecto, puedes definir qué tipo de tarea de etiquetado necesitas. Algunos ejemplos comunes son:</p>
+<p><strong>a) Clasificación de imágenes:</strong> donde se asignan etiquetas a las imágenes (por ejemplo, “perro”, “gato”).</p>
+<p><strong>b) Detección de objetos:</strong> donde se dibujan cuadros alrededor de objetos dentro de una imagen.</p>
+<p><strong>c) Segmentación de imágenes:</strong> donde se etiquetan áreas específicas dentro de la imagen, útiles en tareas de visión por computadora.</p>
+<ul>
+<li><strong>Subir Datos:</strong></li>
+</ul>
+<p>Los datos (imágenes, audios, textos, vídeos, etc.) se cargan al proyecto. Puedes subir tus archivos desde tu computadora o importarlos desde un servidor o almacenamiento en la nube.</p>
+<ul>
+<li><strong>Etiqueta de datos:</strong></li>
+</ul>
+<p>Una vez que los datos estén cargados, puedes comenzar a etiquetar. La interfaz de usuario de Label Studio es bastante intuitiva y permite a los usuarios seleccionar y etiquetar con facilidad. Si estás etiquetando imágenes, por ejemplo, puedes dibujar cuadros o polígonos alrededor de los objetos que quieres identificar y asignarles etiquetas específicas.</p>
+<ul>
+<li><strong>Revisión y Exportación:</strong></li>
+</ul>
+<p>Después de realizar el etiquetado, el trabajo puede ser revisado por otros miembros del equipo (si se está trabajando en grupo). Los datos anotados pueden luego ser exportados en varios formatos, como JSON o CSV, para ser utilizados en el entrenamiento de modelos de Machine Learning.</p>
+</section>
+</section>
+</section>
+<section id="data-adicional" class="level1" data-number="5">
+<h1 data-number="5"><span class="header-section-number">5</span> DATA ADICIONAL</h1>
+<section id="base-datos-area-ancho-y-alto" class="level2" data-number="5.1">
+<h2 data-number="5.1" class="anchored" data-anchor-id="base-datos-area-ancho-y-alto"><span class="header-section-number">5.1</span> Base datos area, ancho y alto</h2>
 <p><a href="https://docs.google.com/spreadsheets/d/1rY7HKKeU-Tlxh1TuSZSKPihBZTVV5Pgbj7mvBfiyOq0/edit?gid=433052962#gid=433052962" class="uri">https://docs.google.com/spreadsheets/d/1rY7HKKeU-Tlxh1TuSZSKPihBZTVV5Pgbj7mvBfiyOq0/edit?gid=433052962#gid=433052962</a></p>
 </section>
-<section id="etiquetas" class="level2" data-number="4.2">
-<h2 data-number="4.2" class="anchored" data-anchor-id="etiquetas"><span class="header-section-number">4.2</span> Etiquetas</h2>
-<p>file:///C:/Users/HP/Desktop/JOSUE-2025/PROGRAMACION/Trabajos%20unid3/Grupo3_tarea-1_hithub/labels.pdf</p>
-</section>
-<section id="recolección-y-preparación-de-las-imágenes" class="level2" data-number="4.3">
-<h2 data-number="4.3" class="anchored" data-anchor-id="recolección-y-preparación-de-las-imágenes"><span class="header-section-number">4.3</span> Recolección y preparación de las imágenes</h2>
+<section id="recolección-y-preparación-de-las-imágenes" class="level2" data-number="5.2">
+<h2 data-number="5.2" class="anchored" data-anchor-id="recolección-y-preparación-de-las-imágenes"><span class="header-section-number">5.2</span> Recolección y preparación de las imágenes</h2>
 <p>Se recolectaron hojas de níspero (Eriobotrya japonica) en diferentes estados morfológicos para asegurar variabilidad dentro del dataset.</p>
 <p>Las hojas se fotografiaron sobre un fondo uniforme para facilitar su identificación en el proceso de anotación.</p>
 <p>Las imágenes fueron guardadas en formato PNG, compatibles con Label Studio.</p>
@@ -257,38 +279,69 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 <p><a href="https://docs.google.com/document/d/1hURhnhOa9-l2D2A5M6_KLxyzQZK8sHNOtXgtDTQrhC8/edit?tab=t.0" class="uri">https://docs.google.com/document/d/1hURhnhOa9-l2D2A5M6_KLxyzQZK8sHNOtXgtDTQrhC8/edit?tab=t.0</a></p>
 </section>
-<section id="configuración-de-label-studio" class="level2" data-number="4.4">
-<h2 data-number="4.4" class="anchored" data-anchor-id="configuración-de-label-studio"><span class="header-section-number">4.4</span> Configuración de Label Studio</h2>
-<p>-Se creó un nuevo proyecto dentro de Label Studio especificando el título, descripción y tipo de tarea.</p>
-<p>-Se importaron todas las imágenes de hojas de níspero mediante la opción de carga local.</p>
-<p>Se configuró la interfaz de anotación seleccionando las herramientas adecuadas (por Polygon).</p>
-<p>-Se definió un conjunto de etiquetas (labels), como:</p>
-<p>-Hoja completa</p>
-<p>-Scala (moneda)</p>
+</section>
+<section id="metodología" class="level1" data-number="6">
+<h1 data-number="6"><span class="header-section-number">6</span> METODOLOGÍA</h1>
+<section id="proceso-de-anotación-de-imágenes-utilizando-label-studio-aplicándolo-a-un-conjunto-de-imágenes-de-hojas-de-níspero-eriobotrya-japonica" class="level2" data-number="6.1">
+<h2 data-number="6.1" class="anchored" data-anchor-id="proceso-de-anotación-de-imágenes-utilizando-label-studio-aplicándolo-a-un-conjunto-de-imágenes-de-hojas-de-níspero-eriobotrya-japonica"><span class="header-section-number">6.1</span> Proceso de anotación de imágenes utilizando Label Studio, aplicándolo a un conjunto de imágenes de hojas de níspero (Eriobotrya japonica)</h2>
+<p>La metodología empleada en este trabajo se desarrolló en cuatro etapas principales: preparación del material visual, configuración de la plataforma, proceso de anotación y exportación de datos. Cada fase se realizó con el objetivo de explicar de manera detallada el funcionamiento de Label Studio para la anotación de imágenes en proyectos de análisis de datos.</p>
+</section>
+<section id="crear-un-proyecto-llamado-etiquetado_imagenes-de-hojas-de-níspero." class="level2" data-number="6.2">
+<h2 data-number="6.2" class="anchored" data-anchor-id="crear-un-proyecto-llamado-etiquetado_imagenes-de-hojas-de-níspero."><span class="header-section-number">6.2</span> Crear un proyecto: Llamado “Etiquetado_Imagenes de hojas de Níspero”.</h2>
+<p><img src="label6.png" class="img-fluid"></p>
+</section>
+<section id="subir-imágenes-imágenes-de-las-hojas-de-níspero" class="level2" data-number="6.3">
+<h2 data-number="6.3" class="anchored" data-anchor-id="subir-imágenes-imágenes-de-las-hojas-de-níspero"><span class="header-section-number">6.3</span> <strong>Subir imágenes: Imágenes de las hojas de Níspero</strong></h2>
+<p><img src="label7.png" class="img-fluid"></p>
+</section>
+<section id="definir-tareas-de-etiquetado" class="level2" data-number="6.4">
+<h2 data-number="6.4" class="anchored" data-anchor-id="definir-tareas-de-etiquetado"><span class="header-section-number">6.4</span> <strong>Definir tareas de etiquetado:</strong></h2>
+<p>Definimos las categorias en nuestro caso es ” hoja y moneda”</p>
+</section>
+<section id="etiquetado" class="level2" data-number="6.5">
+<h2 data-number="6.5" class="anchored" data-anchor-id="etiquetado"><span class="header-section-number">6.5</span> <strong>Etiquetado</strong></h2>
+<p>Primero seleccione la etiqueta para comenzar a dibujar alrededor de las imágenes haciendo puntos.</p>
+<p><img src="label8.png" class="img-fluid"></p>
+</section>
+<section id="revisión-el-etiquetado-se-revisa-y-ajusta-según-sea-necesario" class="level2" data-number="6.6">
+<h2 data-number="6.6" class="anchored" data-anchor-id="revisión-el-etiquetado-se-revisa-y-ajusta-según-sea-necesario"><span class="header-section-number">6.6</span> <strong>Revisión: El etiquetado se revisa y ajusta según sea necesario</strong></h2>
+<p><img src="label9.png" class="img-fluid" style="width:19.2cm"></p>
+<p>Este proceso es sencillo pero sumamente poderoso, ya que permite estructurar y etiquetar la información de forma precisa. Se trata de una etapa esencial para crear datasets de alta calidad, los cuales son indispensables para entrenar, validar y optimizar modelos de inteligencia artificial. Una buena anotación no solo mejora el rendimiento del modelo, sino que también reduce errores, incrementa la capacidad de generalización y facilita el desarrollo de soluciones más robustas en diversos campos de aplicació</p>
 <p><a href="https://docs.google.com/document/d/1hURhnhOa9-l2D2A5M6_KLxyzQZK8sHNOtXgtDTQrhC8/edit?tab=t.ivrc95isks3j" class="uri">https://docs.google.com/document/d/1hURhnhOa9-l2D2A5M6_KLxyzQZK8sHNOtXgtDTQrhC8/edit?tab=t.ivrc95isks3j</a></p>
 <p>Se guardó la plantilla XML generada automáticamente por la plataforma.</p>
 </section>
-<section id="proceso-de-anotación-de-imágenes" class="level2" data-number="4.5">
-<h2 data-number="4.5" class="anchored" data-anchor-id="proceso-de-anotación-de-imágenes"><span class="header-section-number">4.5</span> Proceso de anotación de imágenes</h2>
+<section id="proceso-de-anotación-de-imágenes" class="level2" data-number="6.7">
+<h2 data-number="6.7" class="anchored" data-anchor-id="proceso-de-anotación-de-imágenes"><span class="header-section-number">6.7</span> Proceso de anotación de imágenes</h2>
 <p>Cada imagen fue visualizada de manera individual dentro del entorno de Label Studio.</p>
 <p>Se seleccionó la herramienta de anotación necesaria según la característica que se deseaba delimitar (polígono).</p>
 <p>Se explicó el procedimiento paso a paso para marcar los elementos de interés.</p>
 <p>Para cada anotación se asignó la etiqueta correspondiente y se verificó su precisión antes de continuar con la siguiente imagen.</p>
-<p>Se registraron metadatos relevantes, como el nombre de la imagen, tipo de etiqueta y coordenadas generadas por el sistema.</p>
 <p>Todo el proceso fue documentado para facilitar su explicación en el informe.</p>
 </section>
-<section id="exportación-y-organización-de-los-datos-anotados" class="level2" data-number="4.6">
-<h2 data-number="4.6" class="anchored" data-anchor-id="exportación-y-organización-de-los-datos-anotados"><span class="header-section-number">4.6</span> Exportación y organización de los datos anotados</h2>
+<section id="exportación-y-organización-de-los-datos-anotados" class="level2" data-number="6.8">
+<h2 data-number="6.8" class="anchored" data-anchor-id="exportación-y-organización-de-los-datos-anotados"><span class="header-section-number">6.8</span> Exportación y organización de los datos anotados</h2>
 <p>Una vez completada la anotación del conjunto de imágenes, se utilizó la opción de Export en Label Studio.</p>
 <p>Los datos se exportaron en formatos compatibles con análisis posterior, como YOLO whith images con el nombre “Etiquetado”.</p>
 <p>Repositorio :</p>
 <p><a href="https://github.com/7342664321-bot/LabelStudio_G3.git" class="uri">https://github.com/7342664321-bot/LabelStudio_G3.git</a></p>
 </section>
 </section>
-<section id="conclusiones-1" class="level1" data-number="5">
-<h1 data-number="5"><span class="header-section-number">5</span> CONCLUSIONES</h1>
+<section id="resultados" class="level1" data-number="7">
+<h1 data-number="7"><span class="header-section-number">7</span> RESULTADOS</h1>
+<p><a href="https://drive.google.com/drive/folders/12Rem_kDRw9Jcc2BgpgRblGLQz2I9FndM?usp=sharing" class="uri">https://drive.google.com/drive/folders/12Rem_kDRw9Jcc2BgpgRblGLQz2I9FndM?usp=sharing</a></p>
+</section>
+<section id="conclusiones" class="level1" data-number="8">
+<h1 data-number="8"><span class="header-section-number">8</span> CONCLUSIONES</h1>
 <p>La anotación de imágenes realizada con Label Studio sobre el conjunto de hojas de níspero (Eriobotrya japonica) demuestra cómo un flujo de trabajo estructurado y reproducible mejora la calidad de los datos para proyectos de visión por computadora y análisis agronómico. Mediante la definición clara de etiquetas (Hoja y Escala), el uso de polígonos para delimitar contornos y la vinculación explícita entre escala y hoja, se generó un dataset consistente que facilita medidas cuantitativas (área, largo, ancho) al convertir píxeles a unidades reales usando la moneda como referencia. La configuración del proyecto, la documentación del proceso de anotación y la exportación en formatos compatibles (JSON / YOLO, entre otros) aseguran interoperabilidad con herramientas de programación y modelos de aprendizaje automático.</p>
 <p>Además, el procedimiento aplicado permite detectar y corregir sesgos en la recolección de imágenes (iluminación, fondo, orientación) y estandarizar metadatos, lo que incrementa la fiabilidad de análisis posteriores como clasificación de daños o estimación de biomasa foliar. En resumen, el uso de Label Studio en este trabajo no solo facilita la creación de anotaciones precisas sino que también habilita el desarrollo de modelos predictivos útiles para la agricultura de precisión.</p>
+</section>
+<section id="referencias" class="level1" data-number="9">
+<h1 data-number="9"><span class="header-section-number">9</span> REFERENCIAS</h1>
+<p>Rolon-Mérette, D., Ross, M., Rolon-Mérette, T., &amp; Church, K. (2020). Introduction to Anaconda and Python: Installation and setup. The Quantitative Methods for Psychology, 16(5), S3–S11. <a href="https://doi.org/10.20982/TQMP.16.5.S003" class="uri">https://doi.org/10.20982/TQMP.16.5.S003</a></p>
+<p>JMJ Informático. (s.f.). Anaconda Python: ¿Qué es y cómo utilizar este potente entorno de programación? JMJ Informático. <a href="https://jmjinformatico.es/que-es-anaconda-python/" class="uri">https://jmjinformatico.es/que-es-anaconda-python/</a></p>
+<p>Heartex. (s.f.). Label Studio: Open source data labeling tool. <a href="https://labelstud.io/" class="uri">https://labelstud.io/</a></p>
+<p>Zhang, H., Zhang, Z., Shou, Y., Chen, X., &amp; Song, Y. (2023). A survey on label-efficient learning. arXiv. <a href="https://arxiv.org/abs/2305.14691" class="uri">https://arxiv.org/abs/2305.14691</a></p>
+<p>Singh, H., Nguyen, T., &amp; De Brabandere, B. (2023). Latent space geometry for multi-label classification. arXiv. <a href="https://arxiv.org/abs/2302.14468" class="uri">https://arxiv.org/abs/2302.14468</a></p>
 </section>
 
 </main>
